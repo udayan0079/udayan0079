@@ -235,28 +235,6 @@
 | **🌦️ [WeatherLog](https://github.com/udayan0079/weather-log)** | Live global weather station app with real-time atmospheric metrics and condition-aware animated SVG icons powered by Open-Meteo | `Python` `Flask` `JavaScript` | [![Code](https://img.shields.io/badge/Code-0284C7?style=flat-square&logo=github)](https://github.com/udayan0079/weather-log) [![Live](https://img.shields.io/badge/Live-FF5E00?style=flat-square&logo=render&logoColor=white)](https://weather-log-lusa.onrender.com) |
 | **💸 [Expense Tracker](https://github.com/udayan0079/expense-tracker)** | Offline-first personal finance manager with SQLite singleton storage, real-time balance cards, and full persistent CRUD operations | `Flutter` `Dart` `SQLite` | [![Code](https://img.shields.io/badge/Code-0284C7?style=flat-square&logo=github)](https://github.com/udayan0079/expense-tracker) |
 
-<hr>
-
-# <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="32"> GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=udayan0079&theme=nord_dark" width="100%" alt="GitHub Profile Details" />
-
-<br><br>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=udayan0079&theme=nord_dark" width="32%" alt="GitHub Stats" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=udayan0079&theme=nord_dark" width="32%" alt="Repos Per Language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=udayan0079&theme=nord_dark" width="32%" alt="Most Commit Language" />
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com/?user=udayan0079&theme=nord_dark&hide_border=true&border_radius=10" width="58%" alt="GitHub Streak" />
-
-<br>
-
-</div>
-
 ---
 
 # <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="35" height="35" /> Connect With Me
