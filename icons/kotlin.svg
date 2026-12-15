@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="55" height="55">
+  <defs>
+    <linearGradient id="kt-grad" x1="500.003" x2="-.097" y1="579.106" y2="1079.206" gradientTransform="translate(15.534 -96.774) scale(.1939)" gradientUnits="userSpaceOnUse">
+      <stop offset=".003" stop-color="#e44857"/>
+      <stop offset=".469" stop-color="#c711e1"/>
+      <stop offset="1" stop-color="#7f52ff"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <rect width="128" height="128" rx="24" fill="#242938"/>
+    <g transform="translate(64, 48)">
+      <g transform="translate(-25, -29) scale(0.40)">
+        <path fill="url(#kt-grad)" d="M112.484 112.484H15.516V15.516h96.968L64 64Zm0 0"/>
+      </g>
+      <text x="0" y="54" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="0.4px">Kotlin</text>
+    </g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="55" height="55">
+  <g>
+    <rect width="128" height="128" rx="24" fill="#242938"/>
+    <g transform="translate(64, 50)">
+      <g transform="scale(0.88)">
+        <path d="M0 -34 L26 -22 C26 4 14 20 0 28 C-14 20 -26 4 -26 -22 Z" fill="none" stroke="#2DE370" stroke-width="3.2" stroke-linejoin="round"/>
+        <g stroke="#38BDF8" stroke-width="3.2" stroke-linecap="round">
+          <line x1="-11" y1="-8" x2="11" y2="-8"/>
+          <line x1="-11" y1="2" x2="11" y2="2"/>
+          <line x1="-5" y1="-15" x2="-7" y2="9"/>
+          <line x1="7" y1="-15" x2="5" y2="9"/>
+        </g>
+      </g>
+      <text x="0" y="46" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="0.4px">SHA-256</text>
+    </g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+  </g>
+</svg>

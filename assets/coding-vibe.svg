@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270" width="420" height="270">
+  <defs>
+    <linearGradient id="floorGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220" />
+      <stop offset="100%" stop-color="#162238" />
+    </linearGradient>
+    <linearGradient id="deskTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Isometric Soft Base Platform -->
+  <polygon points="210,70 390,155 210,250 30,155" fill="url(#floorGrad)" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <!-- Left Monitor (Code Editor) -->
+  <g>
+    <polygon points="88,42 195,12 195,110 88,142" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+    <polygon points="94,48 189,21 189,103 94,132" fill="url(#screenGrad)"/>
+    <!-- Code Lines on Left Monitor -->
+    <g opacity="0.95">
+      <line x1="104" y1="60" x2="138" y2="50" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="145" y1="48" x2="175" y2="39" stroke="#2DE370" stroke-width="3" stroke-linecap="round"/>
+      <line x1="112" y1="73" x2="164" y2="57" stroke="#A78BFA" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="112" y1="86" x2="178" y2="66" stroke="#94A3B8" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="112" y1="99" x2="152" y2="87" stroke="#F59E0B" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="104" y1="114" x2="160" y2="97" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/>
+      <!-- Animated Blinking Cursor -->
+      <rect x="165" y="91" width="3" height="8" fill="#2DE370" transform="skewY(-16)">
+        <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <!-- Monitor Stand -->
+    <polygon points="136,127 148,123 150,148 134,152" fill="#334155"/>
+    <ellipse cx="142" cy="150" rx="16" ry="6" fill="#475569"/>
+  </g>
+
+  <!-- Right Monitor (Mobile App / Flutter Preview) -->
+  <g>
+    <polygon points="205,15 305,46 305,140 205,108" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+    <polygon points="211,23 299,51 299,132 211,103" fill="url(#screenGrad)"/>
+    <!-- Phone UI Mockup Inside Right Monitor -->
+    <polygon points="240,38 272,49 272,115 240,104" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+    <polygon points="245,46 267,53 267,72 245,65" fill="#0284C7" opacity="0.85"/>
+    <line x1="246" y1="78" x2="266" y2="85" stroke="#2DE370" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="246" y1="88" x2="262" y2="93" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="256" cy="103" r="3" fill="#38BDF8" filter="url(#softGlow)">
+      <animate attributeName="r" values="2.5;3.8;2.5" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Monitor Stand -->
+    <polygon points="248,121 260,125 262,150 246,146" fill="#334155"/>
+    <ellipse cx="254" cy="149" rx="16" ry="6" fill="#475569"/>
+  </g>
+
+  <!-- Isometric Desk -->
+  <polygon points="75,158 205,106 345,158 215,214" fill="url(#deskTop)" stroke="#94A3B8" stroke-width="1.5"/>
+  <polygon points="75,158 215,214 215,224 75,168" fill="#94A3B8"/>
+  <polygon points="215,214 345,158 345,168 215,224" fill="#64748B"/>
+
+  <!-- Keyboard & Mouse -->
+  <polygon points="150,158 210,134 235,144 175,168" fill="#1E293B"/>
+  <ellipse cx="255" cy="155" rx="8" ry="5" fill="#1E293B"/>
+  <!-- Coffee Mug -->
+  <g transform="translate(115, 146)">
+    <rect x="-7" y="0" width="14" height="14" rx="3" fill="#0284C7"/>
+    <ellipse cx="0" cy="0" rx="7" ry="3" fill="#38BDF8"/>
+    <path d="M-3,-6 Q-1,-11 -3,-15 M3,-6 Q5,-11 3,-15" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" opacity="0.7">
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-3;0,0" dur="2.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Developer Character (Seated Facing Monitors) -->
+  <g>
+    <!-- Chair Back & Cushion -->
+    <path d="M225,180 L258,192 L258,236 L225,224 Z" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+    <!-- Torso / Hoodie -->
+    <path d="M210,150 C225,142 252,148 258,168 L254,208 L206,195 Z" fill="#0F172A"/>
+    <path d="M210,150 C220,145 234,148 240,156 L225,172 L206,166 Z" fill="#1E293B"/>
+    <!-- Left & Right Arms Reaching Keyboard -->
+    <path d="M210,158 L185,162 L176,156" fill="none" stroke="#1E293B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M248,165 L235,168 L224,154" fill="none" stroke="#0F172A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Head & Headphones -->
+    <circle cx="232" cy="128" r="16" fill="#D99B78"/>
+    <path d="M216,126 C216,112 232,107 244,114 C250,118 249,129 246,133 C242,124 228,121 216,126 Z" fill="#0F172A"/>
+    <!-- Headphones Band & Earcup -->
+    <path d="M220,126 C220,109 245,109 246,126" fill="none" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="242" y="122" width="6" height="12" rx="3" fill="#0284C7"/>
+  </g>
+
+  <!-- Floating Code Badge Accent -->
+  <g transform="translate(310, 46)">
+    <rect x="0" y="0" width="54" height="26" rx="8" fill="#0F172A" stroke="#2DE370" stroke-width="1.5"/>
+    <text x="27" y="17" text-anchor="middle" fill="#2DE370" font-family="monospace" font-size="13" font-weight="700">&lt;/&gt;</text>
+    <animateTransform attributeName="transform" type="translate" values="310,46; 310,40; 310,46" dur="2.6s" repeatCount="indefinite"/>
+  </g>
+</svg>

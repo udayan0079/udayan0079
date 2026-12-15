@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="55" height="55">
+  <g>
+    <rect width="128" height="128" rx="24" fill="#242938"/>
+    <g transform="translate(64, 50)">
+      <g transform="scale(0.88)">
+        <path d="M0 -34 L26 -22 C26 4 14 20 0 28 C-14 20 -26 4 -26 -22 Z" fill="none" stroke="#FFCA28" stroke-width="3.2" stroke-linejoin="round"/>
+        <rect x="-11" y="-7" width="22" height="18" rx="4" fill="#FFCA28"/>
+        <path d="M-6 -7 V-14 C-6 -19 6 -19 6 -14 V-7" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+        <circle cx="0" cy="1" r="2.4" fill="#242938"/>
+      </g>
+      <text x="0" y="46" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="0.4px">FireAuth</text>
+    </g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+  </g>
+</svg>
