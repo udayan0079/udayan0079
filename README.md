@@ -1,300 +1,188 @@
 <div id="top"></div>
 
 <div align="center">
-
-<div align="center">
-  <img src="./Github-Cover.svg" alt="Muhaiminur Rahman Udayan Cover Banner" width="100%" />
-</div>
-
-<div align="center">
+  <img src="./Github-Cover.svg" alt="Md. Muhaiminur Rahman Udayan Cover Banner" width="100%" />
   <img src="./intro-text.svg" alt="Animated Intro Banner" width="100%" />
-</div>
-<br>
-<p>
-  <img src="https://komarev.com/ghpvc/?username=udayan0079&label=PROFILE+VIEWS&color=38BDF8&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/udayan0079?label=FOLLOWERS&style=for-the-badge&color=38BDF8&logo=github&logoColor=white" alt="GitHub Followers" />
-</p>
-
+  <br />
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=udayan0079&label=PROFILE+VIEWS&color=38BDF8&style=for-the-badge" alt="Profile Views" />
+    <img src="https://img.shields.io/github/followers/udayan0079?label=FOLLOWERS&style=for-the-badge&color=38BDF8&logo=github&logoColor=white" alt="GitHub Followers" />
+    <a href="https://udayan0079.vercel.app">
+      <img src="https://img.shields.io/badge/PORTFOLIO-udayan0079.vercel.app-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
+    </a>
+  </p>
 </div>
 
 ---
-<table border="0" width="100%">
+
+<table width="100%">
   <tr>
-    <td width="60%" valign="top">
-      <a href="https://github.com/udayan0079"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=15&amp;duration=2500&amp;pause=1200&amp;color=2DE370&amp;background=02100D00&amp;vCenter=true&amp;width=480&amp;height=45&amp;lines=%24+whoami;Muhaiminur+Udayan+%7C+Flutter+%26+Full-Stack+Dev;%24+status;Building+SmartVote+v2.0.2...;%24+stack;Flutter+%E2%80%A2+Dart+%E2%80%A2+Kotlin+%E2%80%A2+Python+%E2%80%A2+Firebase" alt="CLI-Animation" /></a>
-      <p>I'm <b>Md. Muhaiminur Rahman Udayan</b>, a Computer Science &amp; Engineering undergraduate at <b>BUBT</b> and a <b>Flutter &amp; Full-Stack Developer</b> passionate about clean mobile architectures, responsive interfaces, and real-time backend systems.</p>
-      <br/>
-      <h4>⚡ Quick Facts</h4>
+    <td width="64%" valign="top">
+      <a href="https://github.com/udayan0079">
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=15&amp;duration=2500&amp;pause=1200&amp;color=38BDF8&amp;background=02100D00&amp;vCenter=true&amp;width=470&amp;height=38&amp;lines=%24+whoami;Muhaiminur+Udayan+%7C+Flutter+Developer;%24+shipping;Udu's+Chat+v1.0.6+%26+SmartVote+v2.0.2;%24+stack;Flutter+%E2%80%A2+Dart+%E2%80%A2+Firebase+%E2%80%A2+SQLite+%E2%80%A2+Python" alt="CLI Animation" />
+      </a>
+      <p>I'm <b>Md. Muhaiminur Rahman Udayan</b>, a Computer Science &amp; Engineering undergraduate at <b>BUBT (Dhaka)</b> and a <b>Junior Flutter Developer</b> focused on Clean Architecture, responsive mobile UIs, real-time Firebase systems, and practical web tools.</p>
       <ul>
-        <li><b>Building:</b> <code>SmartVote</code> — Play-Store-Ready Real-Time Election &amp; Voting App</li>
-        <li><b>Education:</b> B.Sc. in CSE @ BUBT, Dhaka (2022–2026)</li>
-        <li><b>Ask Me:</b> Flutter, Dart, Kotlin, Jetpack Compose, Python (Flask), Firebase</li>
-        <li><b>Looking to Collaborate:</b> High-impact mobile &amp; full-stack applications</li>
-        <li><b>Portfolio:</b> <a href="https://udayan0079.vercel.app">udayan0079.vercel.app</a></li>
-        <li><b>Social:</b> <a href="https://www.linkedin.com/in/muhaiminur-udayan/">LinkedIn</a> · <a href="https://t.me/Udayan007">Telegram</a></li>
-        <li><b>Focus:</b> Clean Architecture, Provider, REST APIs &amp; reliable UX</li>
-        <li><b>Fun Fact:</b> My Flutter hot-reload is fast, but nothing beats squashing a release bug 10 minutes before demo time.</li>
+        <li><b>Featured Builds:</b> <code>Udu's Chat</code> (real-time messaging) &amp; <code>SmartVote</code> (live election platform)</li>
+        <li><b>Education:</b> B.Sc. in CSE @ Bangladesh University of Business and Technology (2022–2026)</li>
+        <li><b>Core Stack:</b> Flutter, Dart, Provider, Firebase Auth, Cloud Firestore, REST APIs, SQLite</li>
+        <li><b>Web &amp; GIS:</b> Python (Flask), JavaScript, Leaflet.js, OSRM Routing</li>
+        <li><b>Portfolio:</b> <a href="https://udayan0079.vercel.app">udayan0079.vercel.app</a> · <a href="https://www.linkedin.com/in/muhaiminur-udayan/">LinkedIn</a> · <a href="https://t.me/Udayan007">Telegram</a></li>
       </ul>
     </td>
-    <td width="40%" align="center" valign="middle">
-      <img width="100%" alt="coding-vibe" src="./assets/coding-vibe.svg" />
-      <img width="100%" alt="work-life-balance" src="./assets/work-life-balance.svg" />
+    <td width="36%" align="center" valign="middle">
+      <img width="250" alt="Developer coding illustration" src="./assets/coding-vibe.svg" />
     </td>
   </tr>
 </table>
 
 ---
 
+## Tech Stack
 
-# <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="35"> Tech Stack
-
-<div align="center">
-
-## <code style="padding: 4px 14px; color: #38BDF8; font-weight: 800;">PROGRAMMING LANGUAGES</code>
-<p align="center">
-  <img src="./icons/dart.svg" width="70" height="70" alt="Dart" />
-  <img src="./icons/kotlin.svg" width="70" height="70" alt="Kotlin" />
-  <img src="./icons/python.svg" width="70" height="70" alt="Python" />
-  <img src="./icons/java.svg" width="70" height="70" alt="Java" />
-  <img src="./icons/js.svg" width="70" height="70" alt="JavaScript" />
-  <img src="./icons/ts.svg" width="70" height="70" alt="TypeScript" />
-  <img src="./icons/cpp.svg" width="70" height="70" alt="C++" />
-</p>
-
-<br>
-
-## <code style="padding: 4px 14px; color: #38BDF8; font-weight: 800;">MOBILE &amp; FRONTEND</code>
-<p align="center">
-  <img src="./icons/flutter.svg" width="70" height="70" alt="Flutter" />
-  <img src="./icons/jetpack-compose.svg" width="70" height="70" alt="Jetpack Compose" />
-  <img src="./icons/html.svg" width="70" height="70" alt="HTML5" />
-  <img src="./icons/css.svg" width="70" height="70" alt="CSS3" />
-  <img src="./icons/react.svg" width="70" height="70" alt="React" />
-  <img src="./icons/tailwind.svg" width="70" height="70" alt="Tailwind CSS" />
-</p>
-
-<br>
-
-## <code style="padding: 4px 14px; color: #38BDF8; font-weight: 800;">BACKEND &amp; CLOUD</code>
-<p align="center">
-  <img src="./icons/nodejs.svg" width="70" height="70" alt="Node.js" />
-  <img src="./icons/express.svg" width="70" height="70" alt="Express.js" />
-  <img src="./icons/flask.svg" width="70" height="70" alt="Flask" />
-  <img src="./icons/firebase.svg" width="70" height="70" alt="Firebase" />
-  <img src="./icons/rest-api.svg" width="70" height="70" alt="REST APIs" />
-</p>
-
-<br>
-
-## <code style="padding: 4px 14px; color: #38BDF8; font-weight: 800;">DATABASES &amp; LOCAL STORAGE</code>
-<p align="center">
-  <img src="./icons/mongodb.svg" width="70" height="70" alt="MongoDB" />
-  <img src="./icons/sqlite.svg" width="70" height="70" alt="SQLite" />
-  <img src="./icons/hive.svg" width="70" height="70" alt="Hive" />
-</p>
-
-<br>
-
-## <code style="padding: 4px 14px; color: #38BDF8; font-weight: 800;">AUTH &amp; SECURITY</code>
-<p align="center">
-  <img src="./icons/firebase-auth.svg" width="80" height="80" alt="Firebase Auth" />
-  <img src="./icons/oauth2.svg" width="80" height="80" alt="Google OAuth 2.0" />
-  <img src="./icons/jwt.svg" width="80" height="80" alt="JWT" />
-  <img src="./icons/sha256.svg" width="80" height="80" alt="SHA-256" />
-</p>
-
-<br>
-
-## <code style="padding: 4px 14px; color: #38BDF8; font-weight: 800;">DEVELOPER TOOLS</code>
-<p align="center">
-  <img src="./icons/git.svg" width="70" height="70" alt="Git" />
-  <img src="./icons/github.svg" width="70" height="70" alt="GitHub" />
-  <img src="./icons/android-studio.svg" width="70" height="70" alt="Android Studio" />
-  <img src="./icons/vscode.svg" width="70" height="70" alt="VS Code" />
-  <img src="./icons/postman.svg" width="70" height="70" alt="Postman" />
-  <img src="./icons/vercel.svg" width="70" height="70" alt="Vercel" />
-  <img src="./icons/render.svg" width="70" height="70" alt="Render" />
-</p>
-
-</div>
-
----
-
-# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="35" height="35" /> Featured Project
-
-<div style="padding: 25px; background: linear-gradient(145deg, #0d1117, #161b22); border: 2px solid rgba(255,119,0,0.4); border-radius: 24px; box-shadow: 0 20px 60px rgba(0,0,0,0.7);">
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=40&pause=1000&color=FF7700&center=true&vCenter=true&width=500&height=60&lines=SmartVote;" alt="SmartVote Animated Title">
-
-<p align="center" style="color: #8b949e; font-size: 1.2em;">
-  <em>A Play-Store-Ready Real-Time Live Election &amp; Voting Platform (v2.0.2)</em>
-</p>
-
-<div align="center" style="margin: 15px 0 25px 0;">
-  <a href="https://github.com/udayan0079/online-voting-app/blob/main/apk/README.md" target="_blank" style="text-decoration: none !important; margin: 0 6px;">
-    <img src="https://img.shields.io/badge/DOWNLOAD_APK-FF5E00?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" height="32" />
-  </a>
-  <a href="https://github.com/udayan0079/online-voting-app" target="_blank" style="text-decoration: none !important; margin: 0 6px;">
-    <img src="https://img.shields.io/badge/SOURCE_CODE-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" height="32" />
-  </a>
-</div>
-<br>
-
-</div>
-<br>
-
-<div align="center">
-
-## <code style="padding: 4px 14px; color: #38BDF8; font-weight: 800;">KEY FEATURES</code>
-
-</div>
-
-<br>
-
-<table width="100%" style="border: none;">
+<table width="100%">
   <tr>
-    <td width="50%" style="background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 20px; vertical-align: top;">
-      <h4 style="color: #fff;">🔐 Gmail &amp; ID Identity</h4>
-      <p style="color: #8b949e; font-size: 0.95em;">Secure Firebase Auth with Google Sign-In &amp; Gmail, binding verified Employee or Student IDs during onboarding.</p>
+    <td width="50%" valign="top">
+      <b>Languages</b><br />
+      <sub>Dart · Kotlin · Python · Java · JS · TS · C++</sub><br /><br />
+      <img src="./icons/dart.svg" width="32" height="32" alt="Dart" title="Dart" />
+      <img src="./icons/kotlin.svg" width="32" height="32" alt="Kotlin" title="Kotlin" />
+      <img src="./icons/python.svg" width="32" height="32" alt="Python" title="Python" />
+      <img src="./icons/java.svg" width="32" height="32" alt="Java" title="Java" />
+      <img src="./icons/js.svg" width="32" height="32" alt="JavaScript" title="JavaScript" />
+      <img src="./icons/ts.svg" width="32" height="32" alt="TypeScript" title="TypeScript" />
+      <img src="./icons/cpp.svg" width="32" height="32" alt="C++" title="C++" />
     </td>
-    <td width="50%" style="background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 20px; vertical-align: top;">
-      <h4 style="color: #fff;">🗳️ Allowlist &amp; Transaction Lock</h4>
-      <p style="color: #8b949e; font-size: 0.95em;">6-character election codes, bulk ID allowlisting, and dual Firestore <code>runTransaction</code> locks preventing double votes.</p>
+    <td width="50%" valign="top">
+      <b>Mobile &amp; Frontend</b><br />
+      <sub>Flutter · Jetpack Compose · HTML5 · CSS3 · React · Tailwind</sub><br /><br />
+      <img src="./icons/flutter.svg" width="32" height="32" alt="Flutter" title="Flutter" />
+      <img src="./icons/jetpack-compose.svg" width="32" height="32" alt="Jetpack Compose" title="Jetpack Compose" />
+      <img src="./icons/html.svg" width="32" height="32" alt="HTML5" title="HTML5" />
+      <img src="./icons/css.svg" width="32" height="32" alt="CSS3" title="CSS3" />
+      <img src="./icons/react.svg" width="32" height="32" alt="React" title="React" />
+      <img src="./icons/tailwind.svg" width="32" height="32" alt="Tailwind CSS" title="Tailwind CSS" />
     </td>
   </tr>
   <tr>
-    <td width="50%" style="background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 20px; vertical-align: top;">
-      <h4>⚡ Real-Time Live Sync</h4>
-      <p style="color: #8b949e; font-size: 0.95em;">Instantaneous Cloud Firestore snapshot streams for live turnout, vote percentages, countdown timers, and winner announcement.</p>
+    <td width="50%" valign="top">
+      <b>Backend &amp; Cloud</b><br />
+      <sub>Node.js · Express.js · Flask · Firebase · REST APIs</sub><br /><br />
+      <img src="./icons/nodejs.svg" width="32" height="32" alt="Node.js" title="Node.js" />
+      <img src="./icons/express.svg" width="32" height="32" alt="Express.js" title="Express.js" />
+      <img src="./icons/flask.svg" width="32" height="32" alt="Flask" title="Flask" />
+      <img src="./icons/firebase.svg" width="32" height="32" alt="Firebase" title="Firebase" />
+      <img src="./icons/rest-api.svg" width="32" height="32" alt="REST APIs" title="REST APIs" />
     </td>
-    <td width="50%" style="background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 20px; vertical-align: top;">
-      <h4>🛡️ SHA-256 Audit Ledger</h4>
-      <p style="color: #8b949e; font-size: 0.95em;">Cryptographic SHA-256 vote receipts verified in the Blockchain Explorer, plus a 50-language guide &amp; Admin AI assistant.</p>
+    <td width="50%" valign="top">
+      <b>Databases &amp; Local Storage</b><br />
+      <sub>MongoDB · SQLite (sqflite) · Hive</sub><br /><br />
+      <img src="./icons/mongodb.svg" width="32" height="32" alt="MongoDB" title="MongoDB" />
+      <img src="./icons/sqlite.svg" width="32" height="32" alt="SQLite" title="SQLite" />
+      <img src="./icons/hive.svg" width="32" height="32" alt="Hive" title="Hive" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Auth &amp; Security</b><br />
+      <sub>Firebase Auth · Google OAuth 2.0 · JWT · SHA-256</sub><br /><br />
+      <img src="./icons/firebase-auth.svg" width="32" height="32" alt="Firebase Auth" title="Firebase Auth" />
+      <img src="./icons/oauth2.svg" width="32" height="32" alt="Google OAuth 2.0" title="Google OAuth 2.0" />
+      <img src="./icons/jwt.svg" width="32" height="32" alt="JWT" title="JWT" />
+      <img src="./icons/sha256.svg" width="32" height="32" alt="SHA-256" title="SHA-256" />
+    </td>
+    <td width="50%" valign="top">
+      <b>Developer Tools</b><br />
+      <sub>Git · GitHub · Android Studio · VS Code · Postman · Vercel · Render</sub><br /><br />
+      <img src="./icons/git.svg" width="32" height="32" alt="Git" title="Git" />
+      <img src="./icons/github.svg" width="32" height="32" alt="GitHub" title="GitHub" />
+      <img src="./icons/android-studio.svg" width="32" height="32" alt="Android Studio" title="Android Studio" />
+      <img src="./icons/vscode.svg" width="32" height="32" alt="VS Code" title="VS Code" />
+      <img src="./icons/postman.svg" width="32" height="32" alt="Postman" title="Postman" />
+      <img src="./icons/vercel.svg" width="32" height="32" alt="Vercel" title="Vercel" />
+      <img src="./icons/render.svg" width="32" height="32" alt="Render" title="Render" />
     </td>
   </tr>
 </table>
 
-<br>
+---
 
-<div align="center">
+## Featured Projects
 
-## <code style="padding: 4px 14px; color: #38BDF8; font-weight: 800;">ARCHITECTURE &amp; TECH STACK</code>
+<table width="100%">
+  <tr>
+    <td width="58%" valign="top">
+      <h3>01 · Udu's Chat <sup><code>v1.0.6</code></sup></h3>
+      <p>Real-time cross-platform <b>Flutter &amp; Firebase</b> messaging application for instant 1-on-1 conversations and friends-only groups.</p>
+      <ul>
+        <li><b>Auth &amp; Identity:</b> Native Google Sign-In, Gmail auth, password reset, and globally unique User ID search.</li>
+        <li><b>Social Graph:</b> Send, accept, decline, and unfriend requests; build group chats strictly from accepted friends.</li>
+        <li><b>Live Messaging:</b> Swipe-to-reply, edit, delete for everyone/me, emoji picker, and <code>Sending → Sent → Delivered → Seen</code> statuses.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/udayan0079/Udu-s-Chat/raw/main/udus-chat.apk"><img src="https://img.shields.io/badge/APK_v1.0.6-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Download Udu's Chat APK" height="26" /></a>
+        <a href="https://github.com/udayan0079/Udu-s-Chat"><img src="https://img.shields.io/badge/Source_Code-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="Udu's Chat Source Code" height="26" /></a>
+      </p>
+      <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio&theme=dark" height="24" alt="Udu's Chat Stack" />
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <a href="https://github.com/udayan0079/Udu-s-Chat">
+        <img src="./assets/uduchat-preview.jpg" width="100%" alt="Udu's Chat App Preview" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="58%" valign="top">
+      <h3>02 · SmartVote <sup><code>v2.0.2</code></sup></h3>
+      <p>Play-Store-ready <b>Flutter &amp; Cloud Firestore</b> live election and corporate/university voting platform with strict voter verification.</p>
+      <ul>
+        <li><b>Gmail &amp; ID Binding:</b> Google Sign-In &amp; Gmail authentication verified against Employee/Student IDs.</li>
+        <li><b>Access &amp; Anti-Double-Vote:</b> 6-character election codes, bulk voter allowlists, and dual Firestore <code>runTransaction</code> locks.</li>
+        <li><b>Live Audit Ledger:</b> Real-time turnout &amp; countdown sync, cryptographic SHA-256 receipts, and a 50-language guide.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/udayan0079/online-voting-app/raw/main/apk/SmartVote-v2.0.2.apk"><img src="https://img.shields.io/badge/APK_v2.0.2-FF5E00?style=for-the-badge&logo=android&logoColor=white" alt="Download SmartVote APK" height="26" /></a>
+        <a href="https://github.com/udayan0079/online-voting-app/blob/main/playstore_assets/SmartVote-v2.0.2-playstore.aab"><img src="https://img.shields.io/badge/Play_.aab-10B981?style=for-the-badge&logo=googleplay&logoColor=white" alt="SmartVote Play Bundle" height="26" /></a>
+        <a href="https://github.com/udayan0079/online-voting-app"><img src="https://img.shields.io/badge/Source_Code-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="SmartVote Source Code" height="26" /></a>
+      </p>
+      <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio&theme=dark" height="24" alt="SmartVote Stack" />
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <a href="https://github.com/udayan0079/online-voting-app">
+        <img src="./assets/smartvote-preview.jpg" width="100%" alt="SmartVote App Preview" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-</div>
+---
 
-<br>
-
-<div align="center" style="padding: 25px; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 16px; box-shadow: 0 10px 30px -10px rgba(0,0,0,0.3);">
-
-  <p style="color: #8b949e; font-size: 0.95em; margin-bottom: 20px;">
-    Clean modular Flutter architecture backed by Firebase Auth, Cloud Firestore atomic transactions, and cryptographic SHA-256 hash chaining.
-  </p>
-
-  <a href="https://skillicons.dev" target="_blank">
-    <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,nodejs,express,mongodb,androidstudio&theme=dark" alt="SmartVote Tech Stack Icons" />
-  </a>
-
-  <br><br>
-
-  <table width="100%" style="border: none; text-align: left; margin-top: 10px;">
-    <tr>
-      <td width="33%" style="vertical-align: top; padding: 10px;">
-        <strong style="color: #fff; font-size: 0.9em;">Mobile Client</strong>
-        <p style="color: #8b949e; font-size: 0.85em; margin-top: 4px;">Flutter, Dart, Provider, SharedPreferences, 50-Language Guide</p>
-      </td>
-      <td width="33%" style="vertical-align: top; padding: 10px;">
-        <strong style="color: #fff; font-size: 0.9em;">Cloud &amp; Auth</strong>
-        <p style="color: #8b949e; font-size: 0.85em; margin-top: 4px;">Firebase Auth, Google Sign-In, Cloud Firestore Transactions</p>
-      </td>
-      <td width="33%" style="vertical-align: top; padding: 10px;">
-        <strong style="color: #fff; font-size: 0.9em;">Security &amp; Release</strong>
-        <p style="color: #8b949e; font-size: 0.85em; margin-top: 4px;">SHA-256 Ledger, ID Allowlists, Signed APK &amp; Play Bundle (.aab)</p>
-      </td>
-    </tr>
-  </table>
-
-</div>
-
-</div>
-
-<br>
-
-<div align="center">
-
-## <code style="padding: 4px 14px; color: #38BDF8; font-weight: 800;">MORE NOTABLE PROJECTS</code>
-
-</div>
+## More Notable Projects
 
 | Project | Overview | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **💬 [Udu's Chat](https://github.com/udayan0079/Udu-s-Chat)** | WhatsApp-style global messaging Android app with E.164 phone OTP, real-time 1-on-1 &amp; group chats, voice notes, stories, and call signaling | `Kotlin` `Jetpack Compose` `Firebase` | [![Code](https://img.shields.io/badge/Code-0284C7?style=flat-square&logo=github)](https://github.com/udayan0079/Udu-s-Chat) [![Live](https://img.shields.io/badge/Live-FF5E00?style=flat-square&logo=vercel&logoColor=white)](https://udu-s-chat-web.vercel.app) |
-| **🛍️ [CraftyBay E-Commerce](https://github.com/udayan0079/E_commerce_app_By_Flutter)** | Modular Flutter shopping app with layered clean architecture, custom NetworkCaller HTTP service, OTP auth, wishlist, and reactive cart | `Flutter` `Dart` `REST API` | [![Code](https://img.shields.io/badge/Code-0284C7?style=flat-square&logo=github)](https://github.com/udayan0079/E_commerce_app_By_Flutter) |
-| **🗺️ [Bangladesh Map](https://github.com/udayan0079/Bangladesh-Map)** | Interactive GIS web map covering 64 districts &amp; 460+ thanas with inverse border masking, OSRM road routing, and travel-time estimation | `JavaScript` `Leaflet.js` `OSRM` | [![Code](https://img.shields.io/badge/Code-0284C7?style=flat-square&logo=github)](https://github.com/udayan0079/Bangladesh-Map) [![Demo](https://img.shields.io/badge/Demo-FF5E00?style=flat-square&logo=googlechrome&logoColor=white)](https://udayan0079.github.io/Bangladesh-Map/) |
-| **🌦️ [WeatherLog](https://github.com/udayan0079/weather-log)** | Live global weather station app with real-time atmospheric metrics and condition-aware animated SVG icons powered by Open-Meteo | `Python` `Flask` `JavaScript` | [![Code](https://img.shields.io/badge/Code-0284C7?style=flat-square&logo=github)](https://github.com/udayan0079/weather-log) [![Live](https://img.shields.io/badge/Live-FF5E00?style=flat-square&logo=render&logoColor=white)](https://weather-log-lusa.onrender.com) |
-| **💸 [Expense Tracker](https://github.com/udayan0079/expense-tracker)** | Offline-first personal finance manager with SQLite singleton storage, real-time balance cards, and full persistent CRUD operations | `Flutter` `Dart` `SQLite` | [![Code](https://img.shields.io/badge/Code-0284C7?style=flat-square&logo=github)](https://github.com/udayan0079/expense-tracker) |
+| **Bangladesh Map** | Interactive GIS web map covering 64 districts &amp; 460+ thanas with inverse border masking and OSRM road distance/time routing | `JavaScript` `Leaflet.js` `OSRM` | [![Code](https://img.shields.io/badge/Code-0284C7?style=flat-square&logo=github)](https://github.com/udayan0079/Bangladesh-Map) [![Demo](https://img.shields.io/badge/Demo-FF5E00?style=flat-square&logo=googlechrome&logoColor=white)](https://udayan0079.github.io/Bangladesh-Map/) |
+| **CraftyBay E-Commerce** | Modular Flutter shopping app structured into layered clean architecture with custom `NetworkCaller`, OTP verification, wishlist &amp; cart | `Flutter` `Dart` `REST API` | [![Code](https://img.shields.io/badge/Code-0284C7?style=flat-square&logo=github)](https://github.com/udayan0079/E_commerce_app_By_Flutter) |
+| **Expense Tracker** | Offline-first personal finance manager built with a singleton `sqflite` database, real-time balance summary, and CRUD management | `Flutter` `Dart` `SQLite` | [![Code](https://img.shields.io/badge/Code-0284C7?style=flat-square&logo=github)](https://github.com/udayan0079/expense-tracker) |
+| **WeatherLog** | Live global weather station lookup web app powered by Flask and Open-Meteo Geocoding &amp; Forecast APIs | `Python` `Flask` `JavaScript` | [![Code](https://img.shields.io/badge/Code-0284C7?style=flat-square&logo=github)](https://github.com/udayan0079/weather-log) [![Live](https://img.shields.io/badge/Live-FF5E00?style=flat-square&logo=render&logoColor=white)](https://weather-log-lusa.onrender.com) |
 
 ---
-
-# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="35" height="35" /> Connect With Me
 
 <div align="center">
-  <table style="border: 1px solid rgba(56,189,248,0.25); border-radius: 16px; background: linear-gradient(145deg, #0d1117, #161b22); border-collapse: separate; border-spacing: 0; display: inline-table; width: auto; max-width: 100%;">
-    <tr>
-      <td align="center" style="border-right: 1px solid rgba(255,255,255,0.08); padding: 14px 20px; vertical-align: middle;">
-        <p style="margin: 0 0 10px 0; color: #8b949e; font-size: 0.8em; font-weight: 700; letter-spacing: 1px;">FIND ME ON</p>
-        <div style="display: flex; justify-content: center; align-items: center; gap: 8px;">
-          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mruyo23@gmail.com" target="_blank" style="text-decoration: none !important;">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="38" height="38" alt="Gmail" />
-          </a>
-          <a href="https://www.linkedin.com/in/muhaiminur-udayan/" target="_blank" style="text-decoration: none !important;">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="38" height="38" alt="LinkedIn" />
-          </a>
-          <a href="https://t.me/Udayan007" target="_blank" style="text-decoration: none !important;">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="38" height="38" alt="Telegram" />
-          </a>
-          <a href="https://wa.me/8801834900891" target="_blank" style="text-decoration: none !important;">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="38" height="38" alt="WhatsApp" />
-          </a>
-        </div>
-      </td>
-      <td align="left" style="padding: 14px 20px; vertical-align: middle;">
-        <p style="margin: 4px 0; color: #c9d1d9; font-size: 0.9em;">
-          <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/E-Mail.png" width="18" height="18" alt="Email Icon" style="vertical-align: middle; margin-right: 6px;" /> <b style="color: #fff;">Email:</b> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mruyo23@gmail.com" target="_blank" style="color: #38BDF8; text-decoration: none;">mruyo23@gmail.com</a>
-        </p>
-        <p style="margin: 4px 0; color: #c9d1d9; font-size: 0.9em;">
-          <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telephone%20Receiver.png" width="18" height="18" alt="Phone Icon" style="vertical-align: middle; margin-right: 6px;" /> <b style="color: #fff;">Phone:</b> <a href="tel:+8801834900891" style="color: #8b949e; text-decoration: none;">+880 1834-900891</a>
-        </p>
-        <p style="margin: 4px 0; color: #c9d1d9; font-size: 0.9em;">
-          <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20with%20Meridians.png" width="18" height="18" alt="Portfolio Icon" style="vertical-align: middle; margin-right: 6px;" /> <b style="color: #fff;">Portfolio:</b> <a href="https://udayan0079.vercel.app" target="_blank" style="color: #38BDF8; text-decoration: none;">udayan0079.vercel.app</a>
-        </p>
-        <p style="margin: 4px 0; color: #c9d1d9; font-size: 0.9em;">
-          <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/World%20Map.png" width="18" height="18" alt="Map Icon" style="vertical-align: middle; margin-right: 6px;" /> <b style="color: #fff;">Location:</b> Dhaka, Bangladesh <img src="https://flagcdn.com/20x15/bd.png" width="18" height="13" alt="Bangladesh Flag" style="vertical-align: middle; display: inline-block; margin-left: 4px;" />
-        </p>
-      </td>
-    </tr>
-  </table>
-</div>
 
----
+### Connect With Me
 
-<div align="center" style="margin-top: 15px;">
-  <table style="border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 16px; background: linear-gradient(145deg, #0d1117, #161b22); padding: 8px 18px; display: inline-table; margin-bottom: 12px;">
-    <tr>
-      <td align="center" style="vertical-align: middle;">
-        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Sparkling%20Heart.png" width="28" height="28" alt="Heart" style="vertical-align: middle; margin-right: 6px;" />
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=4500&pause=5000&color=38BDF8&center=true&vCenter=true&width=360&height=28&lines=Thanks+for+visiting+my+profile!;Happy+coding+and+keep+building!;" alt="Animated Thanks" style="vertical-align: middle;" />
-        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="28" height="28" alt="Wave" style="vertical-align: middle; margin-left: 6px;" />
-      </td>
-    </tr>
-  </table>
+<p>
+  <a href="https://udayan0079.vercel.app"><img src="https://img.shields.io/badge/Portfolio-udayan0079.vercel.app-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" height="28" /></a>
+  <a href="https://www.linkedin.com/in/muhaiminur-udayan/"><img src="https://img.shields.io/badge/LinkedIn-Muhaiminur_Udayan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28" /></a>
+  <a href="mailto:mruyo23@gmail.com"><img src="https://img.shields.io/badge/Gmail-mruyo23%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" height="28" /></a>
+  <a href="https://t.me/Udayan007"><img src="https://img.shields.io/badge/Telegram-%40Udayan007-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" height="28" /></a>
+  <a href="https://wa.me/8801834900891"><img src="https://img.shields.io/badge/WhatsApp-%2B880_1834--900891-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" height="28" /></a>
+</p>
 
-  <div>
-    <a href="#top" style="text-decoration: none;">
-      <img src="https://img.shields.io/badge/▲_BACK_TO_TOP-0D1117?style=for-the-badge&logoColor=38BDF8&labelColor=161B22&color=38BDF8" alt="Back to Top" height="28"/>
-    </a>
-  </div>
+<sub>Dhaka, Bangladesh · Open to Junior Flutter Developer roles &amp; collaborations · <a href="#top">Back to top ▲</a></sub>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=38BDF8&height=80&section=footer" width="100%" style="display: block; margin-top: 10px;" alt="Footer Wave"/>
+<br /><br />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=38BDF8&height=70&section=footer" width="100%" alt="Footer Wave" />
+
 </div>
