@@ -30,7 +30,7 @@
         <li><b>Education:</b> B.Sc. in CSE @ BUBT, Dhaka (2022–2026)</li>
         <li><b>Ask Me:</b> Flutter, Dart, Kotlin, Jetpack Compose, Python (Flask), Firebase</li>
         <li><b>Looking to Collaborate:</b> High-impact mobile &amp; full-stack applications</li>
-        <li><b>Portfolio:</b> <a href="https://portfolio-udayan2.vercel.app">portfolio-udayan2.vercel.app</a></li>
+        <li><b>Portfolio:</b> <a href="https://udayan0079.vercel.app">udayan0079.vercel.app</a></li>
         <li><b>Social:</b> <a href="https://www.linkedin.com/in/muhaiminur-udayan/">LinkedIn</a> · <a href="https://t.me/Udayan007">Telegram</a></li>
         <li><b>Focus:</b> Clean Architecture, Provider, REST APIs &amp; reliable UX</li>
         <li><b>Fun Fact:</b> My Flutter hot-reload is fast, but nothing beats squashing a release bug 10 minutes before demo time.</li>
@@ -267,7 +267,7 @@
           <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telephone%20Receiver.png" width="18" height="18" alt="Phone Icon" style="vertical-align: middle; margin-right: 6px;" /> <b style="color: #fff;">Phone:</b> <a href="tel:+8801834900891" style="color: #8b949e; text-decoration: none;">+880 1834-900891</a>
         </p>
         <p style="margin: 4px 0; color: #c9d1d9; font-size: 0.9em;">
-          <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20with%20Meridians.png" width="18" height="18" alt="Portfolio Icon" style="vertical-align: middle; margin-right: 6px;" /> <b style="color: #fff;">Portfolio:</b> <a href="https://portfolio-udayan2.vercel.app" target="_blank" style="color: #38BDF8; text-decoration: none;">portfolio-udayan2.vercel.app</a>
+          <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20with%20Meridians.png" width="18" height="18" alt="Portfolio Icon" style="vertical-align: middle; margin-right: 6px;" /> <b style="color: #fff;">Portfolio:</b> <a href="https://udayan0079.vercel.app" target="_blank" style="color: #38BDF8; text-decoration: none;">udayan0079.vercel.app</a>
         </p>
         <p style="margin: 4px 0; color: #c9d1d9; font-size: 0.9em;">
           <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/World%20Map.png" width="18" height="18" alt="Map Icon" style="vertical-align: middle; margin-right: 6px;" /> <b style="color: #fff;">Location:</b> Dhaka, Bangladesh <img src="https://flagcdn.com/20x15/bd.png" width="18" height="13" alt="Bangladesh Flag" style="vertical-align: middle; display: inline-block; margin-left: 4px;" />
