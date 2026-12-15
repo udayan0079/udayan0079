@@ -1,36 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 396" width="100%">
-  <defs>
-    <radialGradient id="tsBg" cx="50%" cy="40%" r="75%">
-      <stop offset="0%" stop-color="#072b26" />
-      <stop offset="55%" stop-color="#031613" />
-      <stop offset="100%" stop-color="#020f0c" />
-    </radialGradient>
-    <linearGradient id="cardHeaderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.0" />
-    </linearGradient>
-    <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2de370" stop-opacity="0" />
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9" />
-      <stop offset="100%" stop-color="#2de370" stop-opacity="0" />
-    </linearGradient>
-    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.5" result="b" />
-      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
-    </filter>
-  </defs>
-
-  <rect x="1" y="1" width="1098" height="394" rx="18" fill="url(#tsBg)" stroke="#164e3f" stroke-width="2" />
-  <rect x="180" y="0" width="740" height="2" fill="url(#neonLine)" />
-  <rect x="180" y="394" width="740" height="2" fill="url(#neonLine)" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 378" width="100%">
+  <rect x="0.5" y="0.5" width="1099" height="377" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1" />
   
   <g>
-    <rect x="26" y="22" width="514" height="108" rx="14" fill="#041916" fill-opacity="0.78" stroke="#185a49" stroke-width="1.4" />
-    <rect x="26" y="22" width="514" height="32" rx="14" fill="url(#cardHeaderGrad)" />
-    <circle cx="44" cy="40" r="3.5" fill="#38BDF8" filter="url(#softGlow)" />
-    <text x="56" y="44" fill="#38BDF8" font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.4">PROGRAMMING LANGUAGES</text>
-    <line x1="40" y1="56" x2="526" y2="56" stroke="#144b3d" stroke-width="1" />
-    <svg x="65" y="64" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+    <rect x="24" y="22" width="516" height="102" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="40" y="46" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Languages</text>
+    <line x1="40" y1="54" x2="524" y2="54" stroke="#21262d" stroke-width="1" />
+    <svg x="71" y="60" width="50" height="50" viewBox="0 0 128 128">
 <g>
     <rect width="128" height="128" rx="24" fill="#242938"/>
     <g transform="translate(64, 48)">
@@ -43,11 +18,11 @@
       </g>
       <text x="0" y="54" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="0.4px">Dart</text>
     </g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="129" y="64" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="133" y="60" width="50" height="50" viewBox="0 0 128 128">
 <defs>
     <linearGradient id="kotlin_kt-grad" x1="500.003" x2="-.097" y1="579.106" y2="1079.206" gradientTransform="translate(15.534 -96.774) scale(.1939)" gradientUnits="userSpaceOnUse">
       <stop offset=".003" stop-color="#e44857"/>
@@ -63,11 +38,11 @@
       </g>
       <text x="0" y="54" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="0.4px">Kotlin</text>
     </g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="193" y="64" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="195" y="60" width="50" height="50" viewBox="0 0 128 128">
 <!-- Unified Dark Tile Badge with SMIL Float Animation -->
   <g>
     <!-- Standard Rounded Badge Base (#242938) -->
@@ -83,16 +58,11 @@
     </g>
 
     <!-- Synced SMIL Floating Animation Loop -->
-    <animateTransform 
-      attributeName="transform" 
-      type="translate" 
-      values="0,0; 0,-4; 0,0" 
-      dur="2.4s" 
-      repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="257" y="64" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="257" y="60" width="50" height="50" viewBox="0 0 128 128">
 <!-- Unified Dark Tile Badge with SMIL Float Animation -->
   <g>
     <!-- Standard Rounded Badge Base with #242938 Background -->
@@ -106,7 +76,7 @@
         <path d="M5338 5058 c3 -96 0 -124 -18 -178 -51 -153 -141 -258 -405 -470 -290 -234 -372 -325 -394 -445 -26 -137 53 -287 264 -504 107 -110 199 -192 180 -161 -40 69 -97 155 -133 205 -90 123 -133 230 -133 331 1 156 77 267 326 476 267 224 385 416 385 624 0 87 -23 171 -58 214 -16 20 -17 16 -14 -92z"/>
         <path d="M5605 4426 c-298 -106 -506 -253 -585 -412 -70 -143 -39 -302 93 -465 62 -77 87 -131 87 -189 0 -48 -35 -135 -63 -159 -31 -25 -17 -31 21 -9 53 31 164 146 186 193 22 46 31 118 22 169 -4 19 -39 84 -78 143 -89 135 -108 176 -108 236 0 63 31 126 99 200 63 69 211 182 328 251 74 44 134 86 123 85 -3 0 -59 -19 -125 -43z"/>
         <!-- Steam rising sub-loop -->
-        <animateTransform attributeName="transform" type="translate" values="0,0; 0,80; 0,0" dur="2.4s" repeatCount="indefinite"/>
+        
       </g>
 
       <!-- Cup, Body, Saucer, Handle, and Typography (High-Contrast Cyan Blue) -->
@@ -129,16 +99,11 @@
     </g>
 
     <!-- Synced SMIL Floating Animation Loop -->
-    <animateTransform 
-      attributeName="transform" 
-      type="translate" 
-      values="0,0; 0,-4; 0,0" 
-      dur="2.4s" 
-      repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="321" y="64" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="319" y="60" width="50" height="50" viewBox="0 0 128 128">
 <g>
     <!-- Background -->
     <rect width="128" height="128" rx="20" fill="#F7DF1E"/>
@@ -153,16 +118,11 @@
     </g>
 
     <!-- Native SMIL Looping Float Animation -->
-    <animateTransform 
-      attributeName="transform" 
-      type="translate" 
-      values="0,0; 0,-4; 0,0" 
-      dur="2.4s" 
-      repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="385" y="64" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="381" y="60" width="50" height="50" viewBox="0 0 128 128">
 <g>
     <!-- TypeScript Official Blue Badge -->
     <rect width="128" height="128" rx="20" fill="#3178C6"/>
@@ -177,31 +137,24 @@
     </g>
 
     <!-- Native SMIL Smooth Hover Loop -->
-    <animateTransform 
-      attributeName="transform" 
-      type="translate" 
-      values="0,0; 0,-4; 0,0" 
-      dur="2.4s" 
-      repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="449" y="64" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="443" y="60" width="50" height="50" viewBox="0 0 128 128">
 <g>
     <rect width="128" height="128" rx="20" fill="#00599C"/>
     <path fill="#fff" d="M64 28a36 36 0 1 0 25 62l-9-9a23 23 0 1 1-16-39 23 23 0 0 1 16 6l9-9A36 36 0 0 0 64 28zm26 28h5v8h8v5h-8v8h-5v-8h-8v-5h8zm17 0h5v8h8v5h-8v8h-5v-8h-8v-5h8z"/>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.5s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
   </g>
   <g>
-    <rect x="560" y="22" width="514" height="108" rx="14" fill="#041916" fill-opacity="0.78" stroke="#185a49" stroke-width="1.4" />
-    <rect x="560" y="22" width="514" height="32" rx="14" fill="url(#cardHeaderGrad)" />
-    <circle cx="578" cy="40" r="3.5" fill="#2DE370" filter="url(#softGlow)" />
-    <text x="590" y="44" fill="#2DE370" font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.4">MOBILE &amp; FRONTEND</text>
-    <line x1="574" y1="56" x2="1060" y2="56" stroke="#144b3d" stroke-width="1" />
-    <svg x="621" y="64" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+    <rect x="560" y="22" width="516" height="102" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="576" y="46" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Mobile &amp; Frontend</text>
+    <line x1="576" y1="54" x2="1060" y2="54" stroke="#21262d" stroke-width="1" />
+    <svg x="628" y="60" width="50" height="50" viewBox="0 0 128 128">
 <g>
     <rect width="128" height="128" rx="24" fill="#242938"/>
     <g transform="translate(64, 48)">
@@ -215,11 +168,11 @@
       </g>
       <text x="0" y="54" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="0.4px">Flutter</text>
     </g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="689" y="64" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="694" y="60" width="50" height="50" viewBox="0 0 128 128">
 <g>
     <rect width="128" height="128" rx="24" fill="#242938"/>
     <g transform="translate(64, 48)">
@@ -231,11 +184,11 @@
       </g>
       <text x="0" y="54" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="0.2px">Compose</text>
     </g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="757" y="64" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="760" y="60" width="50" height="50" viewBox="0 0 128 128">
 <!-- Unified Dark Tile Badge with SMIL Float Animation -->
   <g>
     <!-- Standard Rounded Badge Base (#242938) -->
@@ -260,16 +213,11 @@
     </g>
 
     <!-- Synced SMIL Floating Animation Loop -->
-    <animateTransform 
-      attributeName="transform" 
-      type="translate" 
-      values="0,0; 0,-4; 0,0" 
-      dur="2.4s" 
-      repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="825" y="64" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="826" y="60" width="50" height="50" viewBox="0 0 128 128">
 <!-- Unified Dark Tile Badge with SMIL Float Animation -->
   <g>
     <!-- Standard Rounded Badge Base (#242938) -->
@@ -300,27 +248,22 @@
     </g>
 
     <!-- Synced SMIL Floating Animation Loop -->
-    <animateTransform 
-      attributeName="transform" 
-      type="translate" 
-      values="0,0; 0,-4; 0,0" 
-      dur="2.4s" 
-      repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="893" y="64" width="52" height="52" viewBox="-13.5 -16.2 27.0 30.4">
+<svg x="892" y="60" width="50" height="50" viewBox="-11.5 -10.2 23 20.4">
 <rect x="-11.5" y="-10.2" width="23" height="20.4" rx="4" fill="#20232A"/>
   <circle cx="0" cy="0" r="2.05" fill="#61DAFB"/>
   <g stroke="#61DAFB" stroke-width="1" fill="none">
     <ellipse rx="11" ry="4.2"/>
     <ellipse rx="11" ry="4.2" transform="rotate(60)"/>
     <ellipse rx="11" ry="4.2" transform="rotate(120)"/>
-    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="961" y="64" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="958" y="60" width="50" height="50" viewBox="0 0 128 128">
 <!-- Unified Dark Tile Badge with SMIL Float Animation -->
   <g>
     <!-- Standard Rounded Badge Base (#242938) -->
@@ -347,23 +290,16 @@
     </g>
 
     <!-- Synced SMIL Floating Animation Loop -->
-    <animateTransform 
-      attributeName="transform" 
-      type="translate" 
-      values="0,0; 0,-4; 0,0" 
-      dur="2.4s" 
-      repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
   </g>
   <g>
-    <rect x="26" y="146" width="514" height="108" rx="14" fill="#041916" fill-opacity="0.78" stroke="#185a49" stroke-width="1.4" />
-    <rect x="26" y="146" width="514" height="32" rx="14" fill="url(#cardHeaderGrad)" />
-    <circle cx="44" cy="164" r="3.5" fill="#38BDF8" filter="url(#softGlow)" />
-    <text x="56" y="168" fill="#38BDF8" font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.4">BACKEND &amp; CLOUD</text>
-    <line x1="40" y1="180" x2="526" y2="180" stroke="#144b3d" stroke-width="1" />
-    <svg x="121" y="188" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+    <rect x="24" y="138" width="516" height="102" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="40" y="162" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Backend &amp; Cloud</text>
+    <line x1="40" y1="170" x2="524" y2="170" stroke="#21262d" stroke-width="1" />
+    <svg x="125" y="176" width="50" height="50" viewBox="0 0 128 128">
 <defs>
     <clipPath id="nodejs_node-a">
       <path d="M239.03 226.605l-42.13 24.317c-1.578.91-2.546 2.59-2.546 4.406v48.668c0 1.817.968 3.496 2.546 4.406l42.133 24.336c1.575.907 3.517.907 5.09 0l42.126-24.336c1.57-.91 2.54-2.59 2.54-4.406v-48.668c0-1.816-.97-3.496-2.55-4.406l-42.12-24.317c-.79-.453-1.67-.68-2.55-.68-.88 0-1.76.227-2.55.68"/>
@@ -431,11 +367,11 @@
     </g>
 
     <!-- Synced SMIL Floating Animation Loop -->
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="189" y="188" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="191" y="176" width="50" height="50" viewBox="0 0 128 128">
 <!-- Unified Dark Tile Badge with SMIL Float Animation -->
   <g>
     <!-- Standard Rounded Badge Base (#242938) -->
@@ -485,11 +421,11 @@
     </g>
 
     <!-- Synced SMIL Floating Animation Loop -->
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="257" y="188" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="257" y="176" width="50" height="50" viewBox="0 0 128 128">
 <g>
     <rect width="128" height="128" rx="24" fill="#242938"/>
     <g transform="translate(64, 48)">
@@ -502,11 +438,11 @@
       </g>
       <text x="0" y="54" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="0.4px">Flask</text>
     </g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="325" y="188" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="323" y="176" width="50" height="50" viewBox="0 0 128 128">
 <g>
     <rect width="128" height="128" rx="24" fill="#242938"/>
     <g transform="translate(64, 48)">
@@ -517,11 +453,11 @@
       </g>
       <text x="0" y="54" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="0.3px">Firebase</text>
     </g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="393" y="188" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="389" y="176" width="50" height="50" viewBox="0 0 128 128">
 <g>
     <rect width="128" height="128" rx="24" fill="#242938"/>
     <g transform="translate(64, 48)">
@@ -537,18 +473,16 @@
       </g>
       <text x="0" y="54" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="0.4px">REST API</text>
     </g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
   </g>
   <g>
-    <rect x="560" y="146" width="514" height="108" rx="14" fill="#041916" fill-opacity="0.78" stroke="#185a49" stroke-width="1.4" />
-    <rect x="560" y="146" width="514" height="32" rx="14" fill="url(#cardHeaderGrad)" />
-    <circle cx="578" cy="164" r="3.5" fill="#2DE370" filter="url(#softGlow)" />
-    <text x="590" y="168" fill="#2DE370" font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.4">DATABASES &amp; STORAGE</text>
-    <line x1="574" y1="180" x2="1060" y2="180" stroke="#144b3d" stroke-width="1" />
-    <svg x="723" y="188" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+    <rect x="560" y="138" width="516" height="102" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="576" y="162" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Databases &amp; Local Storage</text>
+    <line x1="576" y1="170" x2="1060" y2="170" stroke="#21262d" stroke-width="1" />
+    <svg x="727" y="176" width="50" height="50" viewBox="0 0 128 128">
 <!-- Unified Dark Tile Badge with SMIL Float Animation -->
   <g>
     <!-- Standard Rounded Badge Base (#242938) -->
@@ -579,16 +513,11 @@
     </g>
 
     <!-- Synced SMIL Floating Animation Loop -->
-    <animateTransform 
-      attributeName="transform" 
-      type="translate" 
-      values="0,0; 0,-4; 0,0" 
-      dur="2.4s" 
-      repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="791" y="188" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="793" y="176" width="50" height="50" viewBox="0 0 128 128">
 <defs>
     <linearGradient id="sqlite_sq-grad" x1="-15.615" x2="-6.741" y1="-9.108" y2="-9.108" gradientTransform="rotate(90 -90.486 64.634) scale(9.2712)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#95d7f4" offset="0"/>
@@ -606,11 +535,11 @@
       </g>
       <text x="0" y="54" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="0.4px">SQLite</text>
     </g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="859" y="188" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="859" y="176" width="50" height="50" viewBox="0 0 128 128">
 <g>
     <rect width="128" height="128" rx="24" fill="#242938"/>
     <g transform="translate(64, 48)">
@@ -623,18 +552,16 @@
       </g>
       <text x="0" y="54" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="0.5px">Hive</text>
     </g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
   </g>
   <g>
-    <rect x="26" y="270" width="514" height="108" rx="14" fill="#041916" fill-opacity="0.78" stroke="#185a49" stroke-width="1.4" />
-    <rect x="26" y="270" width="514" height="32" rx="14" fill="url(#cardHeaderGrad)" />
-    <circle cx="44" cy="288" r="3.5" fill="#FF7700" filter="url(#softGlow)" />
-    <text x="56" y="292" fill="#FF7700" font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.4">AUTH &amp; SECURITY</text>
-    <line x1="40" y1="304" x2="526" y2="304" stroke="#144b3d" stroke-width="1" />
-    <svg x="155" y="312" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+    <rect x="24" y="254" width="516" height="102" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="40" y="278" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Auth &amp; Security</text>
+    <line x1="40" y1="286" x2="524" y2="286" stroke="#21262d" stroke-width="1" />
+    <svg x="158" y="292" width="50" height="50" viewBox="0 0 128 128">
 <g>
     <rect width="128" height="128" rx="24" fill="#242938"/>
     <g transform="translate(64, 50)">
@@ -646,11 +573,11 @@
       </g>
       <text x="0" y="46" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="0.4px">FireAuth</text>
     </g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="223" y="312" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="224" y="292" width="50" height="50" viewBox="0 0 128 128">
 <!-- Unified Dark Tile Badge with SMIL Float Animation -->
   <g>
     <!-- Standard Rounded Badge Base (#242938) -->
@@ -696,16 +623,11 @@
     </g>
 
     <!-- Synced SMIL Floating Animation Loop -->
-    <animateTransform 
-      attributeName="transform" 
-      type="translate" 
-      values="0,0; 0,-4; 0,0" 
-      dur="2.4s" 
-      repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="291" y="312" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="290" y="292" width="50" height="50" viewBox="0 0 128 128">
 <!-- Unified Dark Tile Badge with SMIL Float Animation -->
   <g>
     <!-- Standard Rounded Badge Base (#242938) -->
@@ -768,16 +690,11 @@
     </g>
 
     <!-- Synced SMIL Floating Animation Loop -->
-    <animateTransform 
-      attributeName="transform" 
-      type="translate" 
-      values="0,0; 0,-4; 0,0" 
-      dur="2.4s" 
-      repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="359" y="312" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="356" y="292" width="50" height="50" viewBox="0 0 128 128">
 <g>
     <rect width="128" height="128" rx="24" fill="#242938"/>
     <g transform="translate(64, 50)">
@@ -792,18 +709,16 @@
       </g>
       <text x="0" y="46" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="0.4px">SHA-256</text>
     </g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
   </g>
   <g>
-    <rect x="560" y="270" width="514" height="108" rx="14" fill="#041916" fill-opacity="0.78" stroke="#185a49" stroke-width="1.4" />
-    <rect x="560" y="270" width="514" height="32" rx="14" fill="url(#cardHeaderGrad)" />
-    <circle cx="578" cy="288" r="3.5" fill="#38BDF8" filter="url(#softGlow)" />
-    <text x="590" y="292" fill="#38BDF8" font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.4">DEVELOPER TOOLS</text>
-    <line x1="574" y1="304" x2="1060" y2="304" stroke="#144b3d" stroke-width="1" />
-    <svg x="599" y="312" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+    <rect x="560" y="254" width="516" height="102" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="576" y="278" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Developer Tools</text>
+    <line x1="576" y1="286" x2="1060" y2="286" stroke="#21262d" stroke-width="1" />
+    <svg x="607" y="292" width="50" height="50" viewBox="0 0 128 128">
 <!-- Unified Dark Tile Badge with SMIL Float Animation -->
   <g>
     <!-- Standard Rounded Badge Base (#242938) -->
@@ -819,16 +734,11 @@
     </g>
 
     <!-- Synced SMIL Floating Animation Loop -->
-    <animateTransform 
-      attributeName="transform" 
-      type="translate" 
-      values="0,0; 0,-4; 0,0" 
-      dur="2.4s" 
-      repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="663" y="312" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="669" y="292" width="50" height="50" viewBox="0 0 128 128">
 <!-- Unified Dark Tile Badge with SMIL Float Animation -->
   <g>
     <!-- Standard Rounded Badge Base (#242938) -->
@@ -840,16 +750,11 @@
     </g>
 
     <!-- Synced SMIL Floating Animation Loop -->
-    <animateTransform 
-      attributeName="transform" 
-      type="translate" 
-      values="0,0; 0,-4; 0,0" 
-      dur="2.4s" 
-      repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="727" y="312" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="731" y="292" width="50" height="50" viewBox="0 0 128 128">
 <g>
     <rect width="128" height="128" rx="24" fill="#242938"/>
     <g transform="translate(64, 48)">
@@ -863,11 +768,11 @@
       </g>
       <text x="0" y="54" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="0.2px">Studio</text>
     </g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="791" y="312" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="793" y="292" width="50" height="50" viewBox="0 0 128 128">
 <defs>
     <mask id="vscode_vs-m" width="128" height="128" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha">
       <path fill="#fff" fill-rule="evenodd" d="M90.767 127.126a7.968 7.968 0 0 0 6.35-.244l26.353-12.681a8 8 0 0 0 4.53-7.209V21.009a8 8 0 0 0-4.53-7.21L97.117 1.12a7.97 7.97 0 0 0-9.093 1.548l-50.45 46.026L15.6 32.013a5.328 5.328 0 0 0-6.807.302l-7.048 6.411a5.335 5.335 0 0 0-.006 7.888L20.796 64 1.74 81.387a5.336 5.336 0 0 0 .006 7.887l7.048 6.411a5.327 5.327 0 0 0 6.807.303l21.974-16.68 50.45 46.025a7.96 7.96 0 0 0 2.743 1.793Zm5.252-92.183L57.74 64l38.28 29.058V34.943Z" clip-rule="evenodd"/>
@@ -885,11 +790,11 @@
       </g>
       <text x="0" y="54" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="0.2px">VS Code</text>
     </g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="855" y="312" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="855" y="292" width="50" height="50" viewBox="0 0 128 128">
 <defs>
     <style><![CDATA[
       .pm-w { fill: #FFFFFF; }
@@ -944,16 +849,11 @@
     </g>
 
     <!-- Synced SMIL Floating Animation Loop -->
-    <animateTransform 
-      attributeName="transform" 
-      type="translate" 
-      values="0,0; 0,-4; 0,0" 
-      dur="2.4s" 
-      repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="919" y="312" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="917" y="292" width="50" height="50" viewBox="0 0 128 128">
 <!-- Unified Dark Tile Badge with SMIL Float Animation -->
   <g>
     <!-- Standard Rounded Badge Base (#242938) -->
@@ -965,16 +865,11 @@
     </g>
 
     <!-- Synced SMIL Floating Animation Loop -->
-    <animateTransform 
-      attributeName="transform" 
-      type="translate" 
-      values="0,0; 0,-4; 0,0" 
-      dur="2.4s" 
-      repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
-<svg x="983" y="312" width="52" height="52" viewBox="-2.0 -6.0 132.0 138.0">
+<svg x="979" y="292" width="50" height="50" viewBox="0 0 128 128">
 <g>
     <rect width="128" height="128" rx="24" fill="#242938"/>
     <g transform="translate(64, 48)">
@@ -985,7 +880,7 @@
       </g>
       <text x="0" y="54" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="0.4px">Render</text>
     </g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    
   </g>
 
 </svg>
